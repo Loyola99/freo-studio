@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>관리 화면 — 한빛청년회 (예시 사이트)</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="youth.css">
+</head>
+<body>
+  <div class="demo-bar">관리 화면 체험 · 여기서 올린 글은 이 브라우저에만 저장되고 다른 사람에게는 보이지 않습니다 · <a href="../../work/youth.html">프레오스튜디오 사례로 돌아가기</a></div>
+  <div class="admin-wrap">
+    <aside class="admin-side">
+      <div class="who">한빛청년회 관리</div>
+      <a class="on" href="admin.html">소식 올리기</a>
+      <a href="about.html#org">조직도 (회기별)</a>
+      <a href="news.html#album">사진첩</a>
+      <a href="index.html">← 사이트 보기</a>
+    </aside>
+    <main class="admin-main">
+      <h1 class="y-title">소식 올리기</h1>
+      <p class="y-lead">담당자가 제작자에게 부탁하지 않고 직접 공지와 활동 소식을 올리는 화면입니다. 한 번 올려 보세요.</p>
+      <div class="admin">
+        <div class="panel">
+          <h2>새 글</h2>
+          <form data-admin-form>
+            <div class="row2">
+              <label>분류<select name="type"><option>공지</option><option selected>활동</option><option>행사</option></select></label>
+              <label>날짜<input type="date" name="date"></label>
+            </div>
+            <label>제목<input name="title" maxlength="60" placeholder="예: 12월 김장 나눔 봉사 후기"></label>
+            <label>내용 (한두 줄)<textarea name="body" rows="3" maxlength="140" placeholder="예: 회원 30명이 김치 200포기를 담갔습니다."></textarea></label>
+            <label>대표 그림<select name="pic"><option value="p1">초록 언덕</option><option value="p2">노을</option><option value="p3" selected>밤하늘</option><option value="p4">하늘색</option><option value="p5">분홍</option><option value="p6">회색 마을</option></select></label>
+            <button class="y-btn navy" type="submit">올리기</button>
+            <p class="toast" data-toast role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="panel">
+          <h2>내가 올린 글</h2>
+          <p class="sub">이 브라우저에서 올린 글만 보입니다. 지우면 사이트에서도 사라집니다.</p>
+          <div class="mine" data-mine></div>
+          <h2 style="margin-top:26px">실제 사이트에서는</h2>
+          <ul class="steps-mini">
+            <li>담당자 계정으로 로그인한 사람만 이 화면에 들어옵니다.</li>
+            <li>사진 여러 장을 한 번에 올려 행사 앨범을 만듭니다.</li>
+            <li>새 회기가 되면 임원 명단을 새로 만들고, 지난 회기는 기록으로 남깁니다.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="youth.js" defer></script>
+</body>
+</html>
