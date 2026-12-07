@@ -173,3 +173,11 @@ section { padding: 96px 0; }
 .brand img { height: 24px; width: auto; }
 .brand small { margin-left: 0; }
 .footer-logo { height: 20px; width: auto; display: inline-block; vertical-align: middle; margin-right: 10px; }
+
+/* 고객사 수상 */
+.award { display: flex; gap: 20px; align-items: center; margin-top: 20px; padding: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.award a { flex: 0 0 120px; border-radius: 10px; overflow: hidden; }
+.award img { display: block; width: 120px; height: 120px; }
+.award p { margin: 0; font-size: 14px; color: var(--ink-2); }
+.award strong { display: block; font-size: 16px; color: var(--ink); margin-bottom: 4px; }
+@media (max-width: 520px) { .award { align-items: flex-start; } .award a { flex-basis: 84px; } .award img { width: 84px; height: 84px; } }
