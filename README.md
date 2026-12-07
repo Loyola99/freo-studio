@@ -1,5 +1,7 @@
 # 프레오 스튜디오 포트폴리오 사이트
 
+공개 주소: https://loyola99.github.io/freo-studio/ (GitHub Pages, main 브랜치 루트 — 푸시하면 1분 안에 반영)
+
 홈페이지·자사몰 제작 대행 소개 + 제작 사례(두묵 자사몰). 빌드 없는 정적 사이트(HTML·CSS)라 GitHub Pages·Netlify 무료로 그대로 올린다.
 
 | 파일 | 내용 |
