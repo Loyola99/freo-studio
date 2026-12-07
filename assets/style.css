@@ -6,7 +6,7 @@
   --line: #e6e7eb;
   --bg: #ffffff;
   --bg-2: #f6f6f3;
-  --accent: #2f5bea;
+  --accent: #054d31;
   --accent-ink: #ffffff;
   --radius: 14px;
   --max: 1120px;
@@ -94,7 +94,7 @@ section { padding: 96px 0; }
 /* 문의 */
 .contact { background: var(--ink); color: #fff; text-align: center; }
 .contact .section-lead { color: #c9ccd3; margin-inline: auto; }
-.contact .eyebrow { color: #9fb6ff; }
+.contact .eyebrow { color: #8fd3b0; }
 .kakao { margin: 34px auto 0; display: inline-flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; background: #fff; color: var(--ink); border-radius: 999px; padding: 10px 10px 10px 24px; }
 .kakao .label { font-size: 14px; color: var(--ink-3); }
 .kakao .id { font-size: 20px; font-weight: 800; letter-spacing: 0.02em; }
@@ -155,3 +155,21 @@ section { padding: 96px 0; }
 .case + .case { margin-top: 24px; }
 .case .shot.crop { aspect-ratio: 16 / 10; }
 .case .shot.crop img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+
+/* 촬영 사례 */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; }
+.gallery .figure a { aspect-ratio: 4 / 3; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; }
+.gallery .wide { grid-column: span 2; grid-row: span 2; }
+.gallery .wide a { aspect-ratio: auto; height: 100%; }
+@media (max-width: 760px) { .gallery { grid-template-columns: 1fr 1fr; } .gallery .wide { grid-column: span 2; grid-row: auto; } .gallery .wide a { aspect-ratio: 4 / 3; } }
+.videos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 44px; }
+.videos video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 12px; background: #000; }
+.videos figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-2); }
+@media (max-width: 640px) { .videos { grid-template-columns: 1fr; } }
+
+/* 로고 */
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand img { height: 24px; width: auto; }
+.brand small { margin-left: 0; }
+.footer-logo { height: 20px; width: auto; display: inline-block; vertical-align: middle; margin-right: 10px; }
