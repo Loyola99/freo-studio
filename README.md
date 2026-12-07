@@ -1,4 +1,4 @@
-# 프레오 스튜디오 포트폴리오 사이트
+# 프레오스튜디오 포트폴리오 사이트
 
 공개 주소: https://loyola99.github.io/freo-studio/ (GitHub Pages, main 브랜치 루트 — 푸시하면 1분 안에 반영)
 
@@ -15,7 +15,7 @@
 
 두 파일(`index.html`, `work/doomook.html`)에서 아래 글자를 모두 바꾼다.
 
-- 상호: `프레오 스튜디오`, `FREO STUDIO`, 로고 글자 `FREO`
+- 상호: `프레오스튜디오`, `FREO STUDIO`, 로고 글자 `FREO`
 - 카카오톡 ID: `qkrwjdan99`
 
 ## 원칙
