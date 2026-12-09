@@ -9,6 +9,7 @@
 | `index.html` | 첫 화면: 하는 일 · 제작 사례 · 진행 방식 · 문의 |
 | `work/doomook.html` | 두묵 자사몰 사례 (쇼핑몰·관리자 화면) |
 | `work/youth.html`, `demo/youth/` | 단체 홈페이지 예시 (가상 단체 한빛청년회). 관리 화면 글은 브라우저 localStorage 에만 저장 |
+| `work/members-club.html` | 자영업자 모임 홈페이지 · 회원 전용 앱 (정상회 도입 제안 데모, **단체명 OO회로 가림**). 캡처 `assets/shots/club-*.webp` 는 배포 데모에서 단체명·지역명을 바꿔 찍음. **정상회 동의 전 공개(푸시) 금지** — `case-members-club` 브랜치에만 있음 |
 | `assets/shots/` | 두묵 화면 캡처 (로컬 `C:\dev\food-commerce` 테스트 데이터, PC 1440px · 모바일 390px) |
 | `assets/style.css`, `assets/site.js` | 스타일, 카카오톡 ID 복사 버튼 |
 
